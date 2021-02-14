@@ -10,4 +10,4 @@ Azure Active Directory: Setting up Device code flow with MSA Personal work accou
 
     >> Redirect URIs( https://login.microsoftonline.com/common/oauth2/nativeclient (native client) , https://login.live.com/oauth20_desktop.srf (LiveSDK) and msale15d19af-29f4-4b32-b5f3-865c5b26f0ab://auth (MSAL only))
 
-2. Copy the Application or client id (e.g. xxxxx)
+    >> Copy the Application or client id (e.g. xxxxx)
