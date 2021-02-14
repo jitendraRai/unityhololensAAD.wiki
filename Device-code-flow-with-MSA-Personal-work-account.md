@@ -6,4 +6,6 @@ Azure Active Directory: Setting up Device code flow with MSA Personal work accou
 
     >> Allow public client flows (Enable the following mobile and desktop flows) - and make it yes.
 
-    >> 
+    >> Add permission and grant permission e.g. mail.read, openid, offline_access, profile, and user.read
+
+    >>
