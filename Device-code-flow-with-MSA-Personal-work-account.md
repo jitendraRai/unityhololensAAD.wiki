@@ -8,4 +8,6 @@ Azure Active Directory: Setting up Device code flow with MSA Personal work accou
 
     >> Add permission and grant permission e.g. mail.read, openid, offline_access, profile, and user.read
 
-    >>
+    >> Redirect URIs( https://login.microsoftonline.com/common/oauth2/nativeclient,https://login.live.com/oauth20_desktop.srf (LiveSDK) and msale15d19af-29f4-4b32-b5f3-865c5b26f0ab://auth (MSAL only))
+
+2. Copy the Application or client id (e.g. xxxxx)
