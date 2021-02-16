@@ -15,8 +15,8 @@ Azure Active Directory: Setting up Device code flow with MSA Personal work accou
 2. Create a C# based on Visual studio 2019.
    >> Add Microsoft.Identity.Client package 
    >> Add below code to access the Device code flow - AAD
-                IPublicClientApplication pubClient = PublicClientApplicationBuilder.Create(sClientID)
-                .WithAuthority("https://login.microsoftonline.com/common")
-                 .WithRedirectUri(redirectUrl)
-                .Build();
+                * IPublicClientApplication pubClient = PublicClientApplicationBuilder.Create(sClientID)
+*                 .WithAuthority("https://login.microsoftonline.com/common")
+*                  .WithRedirectUri(redirectUrl)
+*                 .Build();
 
