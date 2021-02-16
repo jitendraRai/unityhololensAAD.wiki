@@ -24,7 +24,7 @@ Azure Active Directory: Setting up Device code flow with MSA Personal work accou
 
                  .Build();
 
-  >> Add below code to get the token from AAD
+3. Add below code to get the token from AAD
             
                  List<string> Scopes = new List<string> { "User.Read", "Mail.Read" };
 
@@ -39,3 +39,4 @@ Azure Active Directory: Setting up Device code flow with MSA Personal work accou
                     .ExecuteAsync();
 
    
+4. 
