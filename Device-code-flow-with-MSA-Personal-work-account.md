@@ -69,3 +69,5 @@ Azure Active Directory: Setting up Device code flow with MSA Personal work accou
 ***
      [[https://github.com/jitendraRai/unityhololensAAD/blob/main/conscent-perm.JPG|alt=permission]]
 ***
+
+ [[https://github.com/jitendraRai/unityhololensAAD/blob/main/conscent-perm.JPG|alt=permission]]
