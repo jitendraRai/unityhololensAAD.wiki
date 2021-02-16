@@ -12,4 +12,6 @@ Azure Active Directory: Setting up Device code flow with MSA Personal work accou
 
     >> Copy the Application or client id (e.g. xxxxx)
 
-2. 
+2. Create a C# based on Visual studio 2019.
+   >> Add Microsoft.Identity.Client package 
+   >> 
