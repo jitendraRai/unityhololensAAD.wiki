@@ -20,8 +20,22 @@ Azure Active Directory: Setting up Device code flow with MSA Personal work accou
 
                  .WithAuthority("https://login.microsoftonline.com/common")
 
-                 .WithRedirectUri(redirectUrl)
+                 .WithRedirectUri("https://login.microsoftonline.com/common/oauth2/nativeclient")
 
                  .Build();
 
+  >> Add below code to get the token from AAD
+            
+                 List<string> Scopes = new List<string> { "User.Read", "Mail.Read" };
 
+            AuthenticationResult? r = await pubClient
+                    .AcquireTokenWithDeviceCode(
+                    Scopes,
+                    deviceCodeResult =>
+                    {
+                        Console.WriteLine($"Device code message: ~{deviceCodeResult.Message}~ with scopes ~{string.Join(",", deviceCodeResult.Scopes)}~");
+                        return Task.CompletedTask;
+                    })
+                    .ExecuteAsync();
+
+   
