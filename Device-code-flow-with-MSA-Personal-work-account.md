@@ -39,4 +39,21 @@ Azure Active Directory: Setting up Device code flow with MSA Personal work accou
                     .ExecuteAsync();
 
    
-4. 
+4. Add below code to display the token information.
+
+           if (r is null)
+            {
+                Console.WriteLine("null :-(");
+                return 1;
+            }
+
+            Console.WriteLine($"AccessToken={r.AccessToken}");
+            Console.WriteLine($"IdToken={r.IdToken}");
+            Console.WriteLine($"Account={r.Account}");
+            Console.WriteLine($"ExpiresOn={r.ExpiresOn}");
+            Console.WriteLine($"Metadata={r.AuthenticationResultMetadata}");
+            Console.WriteLine($"Scopes={string.Join(';', r.Scopes)}");
+            Console.WriteLine($"Tenant={r.TenantId}");
+            Console.WriteLine($"UniqueId={r.UniqueId}");
+
+5. 
