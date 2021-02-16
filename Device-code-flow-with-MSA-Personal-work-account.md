@@ -57,9 +57,10 @@ Azure Active Directory: Setting up Device code flow with MSA Personal work accou
             Console.WriteLine($"UniqueId={r.UniqueId}");
 
 5. Compile the code and run using Visual Studio 2019.
-        a. Open the Browser and type https://microsoft.com/devicelogin and paste the device code provided by AAD - Device code flow method.
-        b. After successful validation of code, enter MSA account such as hotmail.com or outlook.com or live.com
-        c. enter the valid password 
-        d. validate the consent 
-        e. and close the browser.
+
+      *  Open the Browser and type https://microsoft.com/devicelogin and paste the device code provided by AAD - Device code flow method.
+*        After successful validation of code, enter MSA account such as hotmail.com or outlook.com or live.com
+*        enter the valid password 
+*        validate the consent 
+*        and close the browser.
 6. After successful validation of the MSA account and you can able to see the token information.
