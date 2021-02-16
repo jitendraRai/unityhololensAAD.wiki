@@ -66,8 +66,5 @@ Azure Active Directory: Setting up Device code flow with MSA Personal work accou
 
 ***
 6. After successful validation of the MSA account and you can able to see the token information.
-***
-     [[https://github.com/jitendraRai/unityhololensAAD/blob/main/conscent-perm.JPG|alt=permission]]
-***
 
  [[https://github.com/jitendraRai/unityhololensAAD/blob/main/conscent-perm.JPG|alt=permission]]
