@@ -1,4 +1,15 @@
-Azure Active Directory: Setting up Device code flow with MSA Personal work account. 
+# Why would you use Device Code Flow?
+
+Interactive authentication with Azure AD requires a web browser (for details see Usage of web browsers). However, in the case of devices and operating systems that do not provide a Web browser, Device code flow lets the user use another device (for instance another HoloLens or phone) to sign-in interactively. By using the device code flow, the application obtains tokens through a two-step process especially designed for these devices/OS. Examples of such applications are applications running on HoloLens, iOT, or Command-Line tools (CLI). The idea is that:
+
+Whenever user authentication is required, the app provides a code and asks the user to use another device (such as an internet-connected HoloLens) to navigate to a URL (for instance, http://microsoft.com/devicelogin), where the user will be prompted to enter the code. That done, the web page will lead the user through a normal authentication experience, including consent prompts and multi-factor authentication if necessary.
+
+Upon successful authentication, the Unity based app will receive the required tokens through a back channel and will use it to perform the web API calls it needs.
+
+
+
+
+# Azure Active Directory: Setting up Device code flow with MSA Personal work account. 
 
 1. Create/Register Azure Active Directory with the option #3. 
     _>> Accounts in any organizational directory (Any Azure AD directory - Multitenant) and personal Microsoft accounts (e.g. Skype, Xbox)_
