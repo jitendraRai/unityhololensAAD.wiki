@@ -6,7 +6,10 @@ Whenever user authentication is required, the app provides a code and asks the u
 
 Upon successful authentication, the Unity based app will receive the required tokens through a back channel and will use it to perform the web API calls it needs.
 
+Device Code Flow is only available on public client applications
 
+The authority passed in the PublicClientApplicationBuilder needs to be:
+tenanted (of the form https://login.microsoftonline.com/{tenant}/ where tenant is either the guid representing the tenant ID or a domain associated with the tenant.
 
 
 # Azure Active Directory: Setting up Device code flow with MSA Personal work account. 
